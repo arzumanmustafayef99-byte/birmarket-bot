@@ -1,0 +1,4 @@
+name: Birmarket Bot
+
+on:
+  workflow_dispatch:
